@@ -1,0 +1,1 @@
+Este dato sobrevive aunque se apague la RAM.
